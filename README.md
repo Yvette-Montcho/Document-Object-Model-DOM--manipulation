@@ -24,7 +24,7 @@ Ce projet illustre la puissance de JavaScript pour transformer une page HTML san
 
 ```
 dom-manipulation-ts4a/
-├── exo_modif_DOM.html      # Page HTML de base (Bootstrap Album) — NE PAS MODIFIER
+├── exo_modif_DOM.html      # Page HTML de base (Bootstrap Album) - NE PAS MODIFIER
 ├── script_modif_DOM.js     # Toutes les manipulations DOM en JavaScript
 └── README.md               # Ce fichier
 ```
@@ -33,9 +33,9 @@ dom-manipulation-ts4a/
 
 ## Technologies utilisées
 
-- **HTML5** — structure de la page
-- **Bootstrap 5.3** — mise en page responsive (chargé via CDN)
-- **JavaScript (ES6)** — manipulation du DOM
+- **HTML5** - structure de la page
+- **Bootstrap 5.3** - mise en page responsive (chargé via CDN)
+- **JavaScript (ES6)** - manipulation du DOM
 
 ---
 
